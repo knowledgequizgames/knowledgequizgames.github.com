@@ -1,36 +1,39 @@
 {
-	"lastUpdated": "02/11/2024",
+	"lastUpdated": "08/12/2026",
 	"type": "multiple+interstitial",
 	"multiple": [
 		{
-			"name": "Guess the Word!",
-			"package": "com.idleboots.wordable"
+			"name": "Stupid Test!",
+			"package": "com.knowledgequizgames.stupidtest"
+		},
+		{
+			"name": "Lie Detector Test",
+			"package": "com.knowledgequizgames.liedetector"
 		},
 		{
 			"name": "Guess the Song!",
 			"package": "com.knowledgequizgames.guessthesong"
 		},
 		{
-			"name": "Are You Smart?",
-			"package": "com.knowledgequizgames.stupidtest"
-		},
-		{
-			"name": "Antistress Pop It!",
-			"package": "com.quiznbutton.antistress"
+			"name": "Guess the Word!",
+			"package": "com.idleboots.wordable"
 		}
 	],
 	"interstitial": [
 		{
-			"package": "com.idleboots.wordable"
-		},
-		{
 			"package": "com.knowledgequizgames.stupidtest"
 		},
 		{
-			"package": "com.quiznbutton.antistress"
+			"package": "com.knowledgequizgames.liedetector"
 		},
 		{
 			"package": "com.knowledgequizgames.guessthesong"
+		},
+		{
+			"package": "com.idleboots.wordable"
+		},
+		{
+			"package": "com.quiznbutton.guessthedrawing"
 		}
 	]
 }

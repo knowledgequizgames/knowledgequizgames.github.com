@@ -1,25 +1,28 @@
 {
-	"lastUpdated": "02/11/2024",
+	"lastUpdated": "08/12/2026",
 	"type": "interstitial",
 	"multiple": [
 		{
-			"name": "Guess the Word!",
-			"package": "com.idleboots.wordable"
+			"name": "500 Riddles!",
+			"package": "com.knowledgequizgames.justriddles"
 		},
 		{
-			"name": "Fart Button!",
-			"package": "com.knowledgequizgames.fartbutton"
+			"name": "Shut Up Button!",
+			"package": "com.knowledgequizgames.shutupbutton"
 		},
 		{
-			"name": "Prank Call Animals",
-			"package": "com.quiznbutton.fakecall"
-		},
-		{
-			"name": "Ghost Detector Prank!",
+			"name": "Ghost Detector!",
 			"package": "com.knowledgequizgames.ghostdetectorprank"
+		},
+		{
+			"name": "Stupid Test!",
+			"package": "com.knowledgequizgames.stupidtest"
 		}
 	],
 	"interstitial": [
+		{
+			"package": "com.knowledgequizgames.justriddles"
+		},
 		{
 			"package": "com.knowledgequizgames.shutupbutton"
 		},
@@ -27,16 +30,13 @@
 			"package": "com.knowledgequizgames.ghostdetectorprank"
 		},
 		{
-			"package": "com.knowledgequizgames.wordable"
+			"package": "com.knowledgequizgames.stupidtest"
 		},
 		{
-			"package": "com.quiznbutton.hairclipperprank"
+			"package": "com.knowledgequizgames.scarychatstory"
 		},
 		{
 			"package": "com.quiznbutton.fakecall"
-		},
-		{
-			"package": "com.quiznbutton.fakecallprank"
 		}
 	]
 }

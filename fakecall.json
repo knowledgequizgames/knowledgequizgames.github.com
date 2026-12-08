@@ -1,42 +1,39 @@
 {
-	"lastUpdated": "02/11/2024",
+	"lastUpdated": "08/12/2026",
 	"type": "multiple+interstitial",
 	"multiple": [
 		{
-			"name": "Guess the Word!",
-			"package": "com.idleboots.wordable"
+			"name": "Lie Detector Test",
+			"package": "com.knowledgequizgames.liedetector"
 		},
 		{
-			"name": "Hair Clipper Prank!",
-			"package": "com.quiznbutton.hairclipperprank"
+			"name": "Shut Up Button!",
+			"package": "com.knowledgequizgames.shutupbutton"
 		},
 		{
-			"name": "Antistress Pop It!",
-			"package": "com.quiznbutton.antistress"
+			"name": "Ghost Detector!",
+			"package": "com.knowledgequizgames.ghostdetectorprank"
 		},
 		{
-			"name": "Fart Button!",
-			"package": "com.knowledgequizgames.fartbutton"
+			"name": "Scary Chat Stories",
+			"package": "com.knowledgequizgames.scarychatstory"
 		}
 	],
 	"interstitial": [
 		{
-			"package": "com.idleboots.wordable"
-		},
-		{
-			"package": "com.knowledgequizgames.ghostdetectorprank"
-		},
-		{	
 			"package": "com.knowledgequizgames.liedetector"
 		},
 		{
 			"package": "com.knowledgequizgames.shutupbutton"
 		},
 		{
-			"package": "com.quiznbutton.hairclipperprank"
+			"package": "com.knowledgequizgames.ghostdetectorprank"
 		},
 		{
-			"package": "com.quiznbutton.brokenscreen"
+			"package": "com.knowledgequizgames.scarychatstory"
+		},
+		{
+			"package": "com.knowledgequizgames.justriddles"
 		}
 	]
 }

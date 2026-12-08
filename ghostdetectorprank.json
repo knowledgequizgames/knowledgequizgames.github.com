@@ -1,15 +1,39 @@
 {
-	"lastUpdated": "02/11/2024",
+	"lastUpdated": "08/12/2026",
 	"type": "interstitial",
+	"multiple": [
+		{
+			"name": "Lie Detector Test",
+			"package": "com.knowledgequizgames.liedetector"
+		},
+		{
+			"name": "Scary Chat Stories",
+			"package": "com.knowledgequizgames.scarychatstory"
+		},
+		{
+			"name": "Shut Up Button!",
+			"package": "com.knowledgequizgames.shutupbutton"
+		},
+		{
+			"name": "Fake Call Prank",
+			"package": "com.quiznbutton.fakecall"
+		}
+	],
 	"interstitial": [
 		{
 			"package": "com.knowledgequizgames.liedetector"
 		},
 		{
+			"package": "com.knowledgequizgames.scarychatstory"
+		},
+		{
 			"package": "com.knowledgequizgames.shutupbutton"
 		},
 		{
-			"package": "com.idleboots.wordable"
+			"package": "com.quiznbutton.fakecall"
+		},
+		{
+			"package": "com.knowledgequizgames.justriddles"
 		}
 	]
 }

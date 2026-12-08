@@ -1,25 +1,28 @@
 {
-	"lastUpdated": "02/11/2024",
+	"lastUpdated": "08/12/2026",
 	"type": "multiple+interstitial",
 	"multiple": [
+		{
+			"name": "500 Riddles!",
+			"package": "com.knowledgequizgames.justriddles"
+		},
 		{
 			"name": "Guess the Word!",
 			"package": "com.idleboots.wordable"
 		},
 		{
-			"name": "Riddles!",
-			"package": "com.knowledgequizgames.justriddles"
+			"name": "Stupid Test!",
+			"package": "com.knowledgequizgames.stupidtest"
 		},
 		{
 			"name": "Guess the Song!",
 			"package": "com.knowledgequizgames.guessthesong"
-		},
-		{
-			"name": "Are You Smart?",
-			"package": "com.knowledgequizgames.stupidtest"
 		}
 	],
 	"interstitial": [
+		{
+			"package": "com.knowledgequizgames.justriddles"
+		},
 		{
 			"package": "com.idleboots.wordable"
 		},
@@ -28,6 +31,9 @@
 		},
 		{
 			"package": "com.knowledgequizgames.guessthesong"
+		},
+		{
+			"package": "com.knowledgequizgames.liedetector"
 		}
 	]
 }
