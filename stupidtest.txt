@@ -1,7 +1,0 @@
-18/07/2019
-multiple+interstitial
-Animals Quiz-com.quiznbutton.animalsquiz
-Riddles!-com.knowledgequizgames.justriddles
-Food Quiz-com.quiznbutton.foodquiz
-Guess the Song-com.knowledgequizgames.guessthesong
-com.knowledgequizgames.guessthesong
