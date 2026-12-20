@@ -1,14 +1,14 @@
 {
-	"lastUpdated": "08/12/2026",
+	"lastUpdated": "20/12/2026",
 	"type": "interstitial",
 	"multiple": [
 		{
-			"name": "500 Riddles!",
-			"package": "com.knowledgequizgames.justriddles"
-		},
-		{
 			"name": "Shut Up Button!",
 			"package": "com.knowledgequizgames.shutupbutton"
+		},
+		{
+			"name": "500 Riddles!",
+			"package": "com.knowledgequizgames.justriddles"
 		},
 		{
 			"name": "Ghost Detector!",
@@ -21,10 +21,10 @@
 	],
 	"interstitial": [
 		{
-			"package": "com.knowledgequizgames.justriddles"
+			"package": "com.knowledgequizgames.shutupbutton"
 		},
 		{
-			"package": "com.knowledgequizgames.shutupbutton"
+			"package": "com.knowledgequizgames.justriddles"
 		},
 		{
 			"package": "com.knowledgequizgames.ghostdetectorprank"
