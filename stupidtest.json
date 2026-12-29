@@ -1,7 +1,11 @@
 {
-	"lastUpdated": "08/12/2026",
+	"lastUpdated": "29/12/2026",
 	"type": "multiple+interstitial",
 	"multiple": [
+		{
+			"name": "IQ Test!",
+			"package": "com.idleboots.iqtest"
+		},
 		{
 			"name": "500 Riddles!",
 			"package": "com.knowledgequizgames.justriddles"
@@ -13,13 +17,12 @@
 		{
 			"name": "Guess the Song!",
 			"package": "com.knowledgequizgames.guessthesong"
-		},
-		{
-			"name": "Guess the Word!",
-			"package": "com.idleboots.wordable"
 		}
 	],
 	"interstitial": [
+		{
+			"package": "com.idleboots.iqtest"
+		},
 		{
 			"package": "com.knowledgequizgames.justriddles"
 		},

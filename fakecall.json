@@ -1,5 +1,5 @@
 {
-	"lastUpdated": "08/12/2026",
+	"lastUpdated": "29/12/2026",
 	"type": "multiple+interstitial",
 	"multiple": [
 		{
@@ -15,8 +15,8 @@
 			"package": "com.knowledgequizgames.ghostdetectorprank"
 		},
 		{
-			"name": "Scary Chat Stories",
-			"package": "com.knowledgequizgames.scarychatstory"
+			"name": "IQ Test!",
+			"package": "com.idleboots.iqtest"
 		}
 	],
 	"interstitial": [

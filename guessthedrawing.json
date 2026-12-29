@@ -1,14 +1,14 @@
 {
-	"lastUpdated": "08/12/2026",
+	"lastUpdated": "29/12/2026",
 	"type": "multiple+interstitial",
 	"multiple": [
 		{
-			"name": "500 Riddles!",
-			"package": "com.knowledgequizgames.justriddles"
+			"name": "IQ Test!",
+			"package": "com.idleboots.iqtest"
 		},
 		{
-			"name": "Guess the Word!",
-			"package": "com.idleboots.wordable"
+			"name": "500 Riddles!",
+			"package": "com.knowledgequizgames.justriddles"
 		},
 		{
 			"name": "Stupid Test!",
@@ -20,6 +20,9 @@
 		}
 	],
 	"interstitial": [
+		{
+			"package": "com.idleboots.iqtest"
+		},
 		{
 			"package": "com.knowledgequizgames.justriddles"
 		},
